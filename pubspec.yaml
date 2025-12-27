@@ -1,7 +1,7 @@
 name: it_job_order_form
-description: "IT JOB ORDER FORM web to app"
+description: "IT JOB ORDER web to app"
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.7.2
